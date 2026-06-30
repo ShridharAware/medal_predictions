@@ -1,2 +1,2 @@
-# medal_predictions
+# Medal Predictions
 Basic ML project 
